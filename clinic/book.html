@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<title>Book a visit, Sorrel Clinic</title>
+<script src="data.js" defer></script><script src="book.js" defer></script></head><body class="booking">
+<a class="skip" href="#main">Skip to content</a>
+<aside class="demo" aria-label="Notice">Demonstration website. Sorrel Clinic is not a real clinic.</aside>
+<header><a class="logo" href="index.html"><img src="icon.svg" alt="" width="34" height="34">Sorrel Clinic</a><a class="phone" href="tel:+442079460123">020 7946 0123</a></header>
+<main id="main"><noscript><p class="lead">Online booking needs JavaScript. Please call 020 7946 0123.</p></noscript>
+<form id="form" novalidate><h1>Book a visit</h1>
+<fieldset><legend>What do you need?</legend><div id="care" class="options"></div></fieldset>
+<fieldset><legend>Who would you like to see?</legend><div id="who" class="options"></div></fieldset>
+<fieldset id="when" tabindex="-1"><legend>When?</legend><div id="days" class="days"></div><div id="hours" class="hours"></div><p class="error" id="when-error"></p></fieldset>
+<fieldset><legend>Your details</legend><div class="field"><label for="name">Full name</label><input id="name" autocomplete="name" maxlength="80"><p class="error" id="name-error"></p></div><div class="field"><label for="tel">Mobile number</label><input id="tel" type="tel" autocomplete="tel" maxlength="20"><p class="error" id="tel-error"></p></div><p>We use your number only to confirm this visit.</p></fieldset>
+</form>
+<aside id="summary" aria-label="Your visit"></aside>
+<section id="done" hidden tabindex="-1"></section></main><footer><div><a class="logo" href="index.html">Sorrel Clinic</a><p>14 Quay Street<br>Monday to Friday, 8:00 to 19:00<br>Saturday, 9:00 to 14:00</p></div><div><p><a href="tel:+442079460123">020 7946 0123</a><br><a href="mailto:hello@sorrel.example">hello@sorrel.example</a></p></div><p class="urgent">In an emergency, call 999 or 112. Do not wait for an appointment.</p><p class="small">Demonstration website by Rekhis Zinedine. The clinic, the team, the prices and the free times are invented. The people in the photos are models.</p></footer>
+</body></html>

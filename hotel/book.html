@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0e3a46"><link rel="icon" href="icon.svg"><link rel="preload" href="fonts/ysabeau.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><script src="data.js" defer></script>
+<title>Book a room, Ostrel House</title><script src="book.js" defer></script></head><body class="book">
+<a class="skip" href="#main">Skip to content</a><aside class="demo" aria-label="Notice">Demonstration website. Ostrel House is not a real hotel.</aside>
+<header><a class="name" href="index.html">Ostrel House</a><a class="tel" href="tel:+442079460321">020 7946 0321</a></header>
+<main id="main"><noscript><p class="summary">Online booking needs JavaScript. Please call 020 7946 0321.</p></noscript>
+<form id="form" novalidate><h1>Book a room</h1>
+<fieldset class="pick"><legend>Which room?</legend><div id="rooms" class="rooms"></div></fieldset>
+<div class="cols"><div>
+<section class="dates" aria-labelledby="dates-title"><div class="dates-top"><h2 id="dates-title" tabindex="-1">Which nights?</h2><div><button type="button" id="prev" aria-label="Earlier months"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" id="next" aria-label="Later months"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div></div><p id="hint" class="hint" aria-live="polite"></p><div id="months" class="months"></div><p id="dates-error" class="error"></p></section>
+<fieldset><legend>How many guests?</legend><div id="guests" class="pills"></div></fieldset>
+<fieldset><legend>Who is coming?</legend><div class="field"><label for="name">Full name</label><input id="name" autocomplete="name" maxlength="80"><p class="error" id="name-error"></p></div><div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" maxlength="120"><p class="error" id="email-error"></p></div><div class="field"><label for="note">What you don’t eat, or anything else (optional)</label><textarea id="note" rows="3" maxlength="400"></textarea></div></fieldset></div>
+<aside class="bill" aria-label="Your stay"><img id="bill-photo" src="photos/window.webp" alt="" width="1400" height="933"><div id="bill" aria-live="polite"></div><button class="btn" type="submit">Book this room</button><p class="hint">You pay at the house. Free to cancel until seven days before.</p></aside></div></form>
+<section id="done" hidden tabindex="-1"></section></main><footer><p class="name">Ostrel House</p><p>2 Warren Lane, above the cove<br><a href="tel:+442079460321">020 7946 0321</a><br><a href="mailto:stay@ostrelhouse.example">stay@ostrelhouse.example</a></p><p>Arrive from 15:00<br>Leave by 11:00</p><p class="small">Demonstration website by Rekhis Zinedine. The house, the rooms, the prices, the free nights and the cat’s name are invented.</p></footer>
+</body></html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#16231f"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<title>Reserve a table, Cinderhall</title><script src="data.js" defer></script><script src="reserve.js" defer></script></head><body class="reserve">
+<a class="skip" href="#main">Skip to content</a><aside class="demo" aria-label="Notice">Demonstration website. Cinderhall is not a real restaurant.</aside>
+<header><a class="name" href="index.html">Cinderhall</a><a class="tel" href="tel:+442079460456">020 7946 0456</a></header>
+<main id="main"><div class="view"><img id="view" src="photos/candle.webp" alt="" width="900" height="1125"><p id="recap" aria-live="polite"></p></div>
+<form id="form" novalidate><h1>Reserve a table</h1><noscript><p>Online reservations need JavaScript. Please call 020 7946 0456.</p></noscript>
+<fieldset><legend>How many are you?</legend><div id="guests" class="pills"></div><p class="hint">Nine or more? Call us on <a href="tel:+442079460456">020 7946 0456</a>.</p></fieldset>
+<fieldset><legend>Which day?</legend><div id="days" class="days"></div></fieldset>
+<fieldset id="when" tabindex="-1"><legend>What time?</legend><div id="times" class="pills"></div><p class="error" id="when-error"></p></fieldset>
+<fieldset><legend>Where would you like to sit?</legend><div id="where" class="where"></div></fieldset>
+<fieldset><legend>Who should we expect?</legend><div class="field"><label for="name">Name</label><input id="name" autocomplete="name" maxlength="80"><p class="error" id="name-error"></p></div><div class="field"><label for="tel">Mobile number</label><input id="tel" type="tel" autocomplete="tel" maxlength="20"><p class="error" id="tel-error"></p></div><div class="field"><label for="note">Allergies or a special occasion (optional)</label><textarea id="note" rows="3" maxlength="300"></textarea></div></fieldset>
+<button class="btn big" type="submit">Reserve this table</button><p class="hint">We hold your table for 15 minutes. Free to cancel until noon on the day.</p></form>
+<section id="done" hidden tabindex="-1"></section></main><footer><p class="name">Cinderhall</p><p>8 Foundry Lane<br><a href="tel:+442079460456">020 7946 0456</a><br><a href="mailto:table@cinderhall.example">table@cinderhall.example</a></p><p>Tuesday to Friday, from 17:30<br>Saturday and Sunday, from 12:00<br>Closed on Monday</p><p class="small">Demonstration website by Rekhis Zinedine. The restaurant, the dishes, the prices and the free tables are invented.</p></footer>
+</body></html>
